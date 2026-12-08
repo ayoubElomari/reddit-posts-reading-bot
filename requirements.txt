@@ -1,0 +1,4 @@
+requests
+selenium
+pyttsx3
+moviepy<2
